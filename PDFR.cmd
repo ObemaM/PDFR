@@ -10,7 +10,7 @@ if not exist ".venv\Scripts\python.exe" (
 ".venv\Scripts\python.exe" -X utf8 -m rag1 web --open %*
 if errorlevel 1 (
     echo.
-    echo RAG-1 web server exited with an error.
+    echo PDFR web server exited with an error.
     pause
     exit /b 1
 )

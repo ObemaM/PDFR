@@ -1,4 +1,4 @@
-"""Локальный веб-интерфейс FastAPI для RAG-1 (127.0.0.1, SQLite :memory:)."""
+"""Локальный веб-интерфейс FastAPI для PDFR."""
 
 from __future__ import annotations
 

@@ -1,1 +1,1 @@
-"""Local PDF indexing for RAG-1."""
+"""Local PDF indexing for PDFR."""
